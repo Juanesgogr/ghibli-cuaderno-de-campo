@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghibli API — Cuaderno de campo</title>
+
+  <!-- Tipografías: Fraunces (serif con carácter, para títulos) + Nunito Sans (cuerpo, amigable) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== ENCABEZADO ===================== -->
+  <header class="hero">
+    <div class="hero-texto">
+      <p class="hero-eyebrow">Cuaderno de campo</p>
+      <h1>Registro de campo</h1>
+      <p class="hero-sub">Un registro ilustrado de los personajes del universo Studio Ghibli. Cada ficha guarda sus datos como si fuera un hallazgo de expedición.</p>
+    </div>
+
+    <!-- Pequeño doodle decorativo (hoja), dibujado a mano en SVG -->
+    <svg class="hero-doodle" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M60 10C90 25 105 55 90 90C75 105 45 108 25 90C10 70 15 35 40 18C46 14 54 12 60 10Z" stroke="#47694E" stroke-width="2.5"/>
+      <path d="M60 15C58 45 58 75 45 100" stroke="#47694E" stroke-width="2"/>
+    </svg>
+  </header>
+
+  <!-- Borde de papel rasgado que separa el header del contenido -->
+  <svg class="borde-rasgado" viewBox="0 0 1200 24" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0 12 L20 4 L40 18 L60 6 L80 16 L100 4 L120 14 L140 6 L160 18 L180 8 L200 14 L220 4 L240 16 L260 6 L280 18 L300 4 L320 14 L340 8 L360 16 L380 6 L400 12 L420 4 L440 18 L460 6 L480 16 L500 4 L520 14 L540 6 L560 18 L580 8 L600 14 L620 4 L640 16 L660 6 L680 18 L700 4 L720 14 L740 8 L760 16 L780 6 L800 12 L820 4 L840 18 L860 6 L880 16 L900 4 L920 14 L940 6 L960 18 L980 8 L1000 14 L1020 4 L1040 16 L1060 6 L1080 18 L1100 4 L1120 14 L1140 8 L1160 16 L1180 6 L1200 12 L1200 24 L0 24 Z" fill="#F3ECDA"/>
+  </svg>
+
+  <main>
+
+    <!-- ===================== PANTALLA 1: LISTADO ===================== -->
+    <section id="pantallaListado">
+      <div class="intro">
+        <div>
+          <h2>Explora el archivo</h2>
+          <p>Pulsa el botón para consultar la API y desplegar las fichas de personajes.</p>
+        </div>
+        <button id="btnScan">Iniciar escaneo</button>
+      </div>
+
+      <div id="contenedor" class="grid"></div>
+    </section>
+
+    <!-- ===================== PANTALLA 2: DETALLE ===================== -->
+    <section id="pantallaDetalle" class="oculto">
+      <button id="btnVolver">&larr; Volver al cuaderno</button>
+      <div id="detalleContenido" class="detalle"></div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <p>Datos servidos por <a href="https://ghibliapi.vercel.app/" target="_blank" rel="noopener">Ghibli API</a></p>
+  </footer>
+
+  <script src="logica.js"></script>
+</body>
+</html>
